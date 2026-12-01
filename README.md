@@ -102,7 +102,7 @@ A digital agency initiative focused on professional websites and digital solutio
 
 ---
 
-## 💡 My Philosophy
+## 💡 My Philosophy:
 
 > "Build with curiosity. Learn continuously. Create solutions that make a difference."
 
