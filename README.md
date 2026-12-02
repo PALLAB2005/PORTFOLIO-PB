@@ -116,7 +116,7 @@ A modern, responsive, and interactive personal portfolio website showcasing my s
 
 ---
 
-## 🚀 About Me
+## 🚀 About Me:
 
 Hi, I'm **Pallab Bag**, a Full-Stack Web Developer passionate about building modern, responsive, and user-friendly web applications.
 
